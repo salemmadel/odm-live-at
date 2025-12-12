@@ -1,0 +1,215 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "is_above_the_fold": false,
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "rich_text_headline_nLhj3R": {
+      "type": "rich-text-headline",
+      "name": "Rich Text Header",
+      "settings": {
+        "title": "Geschenke und SETS.",
+        "subtitle": "Moonshine, der Eindruck macht – fertig verpackt zum Verschenken.",
+        "background_color": "#FFFFFF",
+        "text_color": "#000000",
+        "headline_color": "#000000",
+        "border_bottom_color": "#000000",
+        "padding_top": 35,
+        "padding_bottom": 25
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "is_above_the_fold": false,
+        "products_per_page": 20,
+        "columns_desktop": 4,
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "grey_sold_out_products": true,
+        "enable_filtering": false,
+        "filter_type": "horizontal",
+        "enable_sorting": false,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "b35a288e-1d4d-4c9f-863f-8b2b8b8b665d": {
+      "type": "collection-buttons",
+      "disabled": true,
+      "settings": {
+        "title": ""
+      }
+    },
+    "featured_collection_96K78N": {
+      "type": "featured-collection",
+      "settings": {
+        "is_above_the_fold": false,
+        "title": "Weitere Geschenkideen",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "grey_sold_out_products": true,
+        "description_style": "body",
+        "collection": "weitere-geschenkideen",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "section_animation": "none",
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "view_all_button_label": "",
+        "enable_desktop_slider": false,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "cbe3315f-f8cb-41f0-ae0c-13f0734c5157": {
+      "type": "front-collections",
+      "blocks": {
+        "0ec504d9-a16b-4f24-b375-76d9f28c4346": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Alle Artikel",
+            "collection": "all",
+            "view_all_button_label": "Alle Artikel ansehen"
+          }
+        },
+        "61b32522-0c17-4933-80d4-fe760bd590a8": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Bestseller",
+            "collection": "featured",
+            "view_all_button_label": "Alle Bestseller ansehen"
+          }
+        },
+        "template--19083006509396__cbe3315f-f8cb-41f0-ae0c-13f0734c5157-168630028084ff52d1-0": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Alle Sorten",
+            "collection": "moonshine",
+            "view_all_button_label": "Alle Moonshines ansehen"
+          }
+        },
+        "2a9975ec-fad2-4b01-afc1-e53701ea3955": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Merchandise",
+            "collection": "merchandise",
+            "view_all_button_label": ""
+          }
+        },
+        "52b9bf25-3715-4b6e-a0b8-cfb5674359fa": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Gang",
+            "collection": "gang",
+            "view_all_button_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "0ec504d9-a16b-4f24-b375-76d9f28c4346",
+        "61b32522-0c17-4933-80d4-fe760bd590a8",
+        "template--19083006509396__cbe3315f-f8cb-41f0-ae0c-13f0734c5157-168630028084ff52d1-0",
+        "2a9975ec-fad2-4b01-afc1-e53701ea3955",
+        "52b9bf25-3715-4b6e-a0b8-cfb5674359fa"
+      ],
+      "settings": {
+        "is_above_the_fold": false,
+        "title": "Entdecke mehr Produkte",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "grey_sold_out_products": true,
+        "description_style": "body",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "section_animation": "none",
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "9af97c72-5d82-4c1a-b69a-007cd77a4272": {
+      "type": "rich-text",
+      "blocks": {
+        "template--16021900624043__9af97c72-5d82-4c1a-b69a-007cd77a4272-16734491870a1220b5-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Die O'Donnell Geschenksets",
+            "heading_size": "h2"
+          }
+        },
+        "template--16021900624043__9af97c72-5d82-4c1a-b69a-007cd77a4272-16734491870a1220b5-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ein Moonshine <strong>Geschenkset</strong> ist die perfekte Wahl für alle, die auf der Suche nach einem besonderen <strong>Geschenk</strong> für Freunde oder Familie, die gerne ausgefallene Spirituosen genießen. Egal ob zu <strong>Weihnachten</strong>, zum <strong>Geburtstag</strong> oder zur Hochzeit - ein O'Donnell Geschenkset passt immer.</p><p>Einer der größten Vorteile von Moonshine Geschenksets ist die Vielfalt an Geschmacksrichtungen. Es gibt viele fruchtige und klassische Varianten wie z.B. Wilde Beere, Bratapfel, Macadamia oder Harte Nuss.</p><p>Ein weiterer Vorteil von unseren O’Donnell Geschenksets ist, dass sie immer aus mehreren Produkten bestehen. Zum Beispiel, unsere “2er Geschenkbox” bestehend aus zwei Gläsern Moonshine, einem Ausgießer und passenden Schnapsgläsern. Dies macht sie besonders wertvoll und zu einem tollen Erlebnis.</p><p>Moonshine Geschenksets sind eine tolle Geschenkidee, weil sie so vielseitig und eine besondere Ergänzung für jede Spirituosen-Sammlung sind. Sie eignen sich perfekt für Menschen, die gerne ausgefallene Spirituosen genießen und bieten die Möglichkeit, einen besonderen Anlass zu feiern oder jemanden zu überraschen.</p><p>Also mach auch du deinen Liebsten eine Freunde mit einem O’Donnell Geschenkset.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--16021900624043__9af97c72-5d82-4c1a-b69a-007cd77a4272-16734491870a1220b5-0",
+        "template--16021900624043__9af97c72-5d82-4c1a-b69a-007cd77a4272-16734491870a1220b5-1"
+      ],
+      "settings": {
+        "color_scheme": "background-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "rich_text_headline_nLhj3R",
+    "product-grid",
+    "b35a288e-1d4d-4c9f-863f-8b2b8b8b665d",
+    "featured_collection_96K78N",
+    "cbe3315f-f8cb-41f0-ae0c-13f0734c5157",
+    "9af97c72-5d82-4c1a-b69a-007cd77a4272"
+  ]
+}

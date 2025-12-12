@@ -1,0 +1,168 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_headline_QNzwiW": {
+      "type": "rich-text-headline",
+      "name": "Rich Text Header",
+      "settings": {
+        "title": "Unsere XMAS Geschenke.",
+        "subtitle": "Entdecke unsere exklusiven Sets und Geschenkpakete für besonderen Genuss.",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "headline_color": "#000000",
+        "border_bottom_color": "#000000",
+        "padding_top": 25,
+        "padding_bottom": 0
+      }
+    },
+    "image_plain_fr9i3r": {
+      "type": "image-plain",
+      "disabled": true,
+      "name": "t:sections.image-with-text.plain",
+      "settings": {
+        "is_above_the_fold": false,
+        "image": "shopify://shop_images/250623_Spritz_Bundle_Collection_Header_Desktop_1920x500_DE_74d39a5d-0656-4a4b-afba-431115e19221.jpg",
+        "image_mobile": "shopify://shop_images/250623_Spritz_Bundle_Collection_Header_Mobile_1200x900_DE_bfe384a0-96a7-480b-a35b-0d38c97daf2f.jpg",
+        "desktop_image_width": 100,
+        "mobile_image_width": 100,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "full_width_enabled": false
+      }
+    },
+    "rich_text_FecjfN": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_VkFefE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Spritz Bundles",
+            "heading_size": "h1"
+          }
+        },
+        "text_Ajktcn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>KEIN SPRITZ OHNE GLAS – WIR HABEN DA WAS!<br/><a href=\"/products/o-donnell-cap-schwarz\" title=\"O’Donnell Cap Schwarz\"><strong>O’Donnell Cap</strong></a> geschenkt! Ab 69,90€ Bestellwert</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_VkFefE",
+        "text_Ajktcn"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 12,
+        "padding_bottom": 16
+      }
+    },
+    "16546057223ca026c1": {
+      "type": "image-with-text",
+      "blocks": {
+        "165460572214cb22aa-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "O'Donnell Empfehlung",
+            "heading_size": "h1"
+          }
+        },
+        "165460572214cb22aa-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ab jetzt erhältlich - unser Moonshine Adventskalender.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "649d3eb5-c2f0-4463-ae36-a85f8cadd99c": {
+          "type": "caption",
+          "settings": {
+            "caption": "119,- €",
+            "text_style": "subtitle",
+            "text_size": "large"
+          }
+        },
+        "165460572214cb22aa-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "zum Produkt",
+            "button_link": "shopify://products/moonshine-adventskalender-2022",
+            "button_style_white_color": false
+          }
+        }
+      },
+      "block_order": [
+        "165460572214cb22aa-0",
+        "165460572214cb22aa-1",
+        "649d3eb5-c2f0-4463-ae36-a85f8cadd99c",
+        "165460572214cb22aa-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "is_above_the_fold": true,
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "image_caption": "Image Caption",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-2",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "is_above_the_fold": false,
+        "products_per_page": 20,
+        "columns_desktop": 4,
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "grey_sold_out_products": true,
+        "enable_filtering": false,
+        "filter_type": "horizontal",
+        "enable_sorting": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "is_above_the_fold": false,
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    }
+  },
+  "order": [
+    "rich_text_headline_QNzwiW",
+    "image_plain_fr9i3r",
+    "rich_text_FecjfN",
+    "16546057223ca026c1",
+    "product-grid",
+    "banner"
+  ]
+}

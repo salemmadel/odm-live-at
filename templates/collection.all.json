@@ -1,0 +1,180 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_headline_L6JUDt": {
+      "type": "rich-text-headline",
+      "name": "Rich Text Header",
+      "settings": {
+        "title": "Alles von O’Donnell.",
+        "subtitle": "Entdecke die komplette O'Donnell Kollektion.",
+        "background_color": "#FFFFFF",
+        "text_color": "#000000",
+        "headline_color": "#000000",
+        "border_bottom_color": "#000000",
+        "padding_top": 35,
+        "padding_bottom": 25
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "is_above_the_fold": false,
+        "products_per_page": 20,
+        "columns_desktop": 4,
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": true,
+        "grey_sold_out_products": true,
+        "enable_filtering": false,
+        "filter_type": "horizontal",
+        "enable_sorting": false,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "1654605637dcfd3e20": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "is_above_the_fold": false,
+        "title": "Bestseller",
+        "heading_size": "h2",
+        "description": "<p>Unsere Kunden können sich nicht irren</p>",
+        "show_description": false,
+        "grey_sold_out_products": true,
+        "description_style": "body",
+        "collection": "featured",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "section_animation": "none",
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "view_all_button_label": "Alle Bestseller ansehen",
+        "enable_desktop_slider": false,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "is_above_the_fold": false,
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "79e0b43c-9fc9-4176-9bc4-e2c81ae2d5f9": {
+      "type": "front-collections",
+      "blocks": {
+        "template--19083004379476__79e0b43c-9fc9-4176-9bc4-e2c81ae2d5f9-168631530887783a31-0": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Moonshine",
+            "collection": "moonshine",
+            "view_all_button_label": ""
+          }
+        },
+        "613e1815-e311-43b8-9039-66b31f0a5b52": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Sets",
+            "collection": "sets",
+            "view_all_button_label": ""
+          }
+        },
+        "2a4a06fa-fc00-43ef-b266-dd334d4a4f9b": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Bestseller",
+            "collection": "featured",
+            "view_all_button_label": ""
+          }
+        },
+        "4f447b38-c503-41d8-86e3-1012dbffde82": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Merchandise",
+            "collection": "merchandise",
+            "view_all_button_label": ""
+          }
+        },
+        "bba984bf-3df0-4e6a-a75c-2b7034b4ecec": {
+          "type": "collection",
+          "settings": {
+            "default_collection": false,
+            "collection_title": "Gang",
+            "collection": "gang",
+            "view_all_button_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--19083004379476__79e0b43c-9fc9-4176-9bc4-e2c81ae2d5f9-168631530887783a31-0",
+        "613e1815-e311-43b8-9039-66b31f0a5b52",
+        "2a4a06fa-fc00-43ef-b266-dd334d4a4f9b",
+        "4f447b38-c503-41d8-86e3-1012dbffde82",
+        "bba984bf-3df0-4e6a-a75c-2b7034b4ecec"
+      ],
+      "disabled": true,
+      "settings": {
+        "is_above_the_fold": false,
+        "title": "Entdecke mehr Produkte",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "grey_sold_out_products": true,
+        "description_style": "body",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "section_animation": "none",
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "rich_text_headline_L6JUDt",
+    "product-grid",
+    "1654605637dcfd3e20",
+    "banner",
+    "79e0b43c-9fc9-4176-9bc4-e2c81ae2d5f9"
+  ]
+}
