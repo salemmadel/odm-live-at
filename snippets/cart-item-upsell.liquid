@@ -22,9 +22,11 @@
     <div class="swiper cart-upsell-swiper">
       <div class="swiper-wrapper">
         {%- for item in upsell_products -%}
-          <div class="swiper-slide">
-            {% render 'cart-upsell-item' product_data: item.settings.product, index: forloop.index %}
-          </div>
+          {%- if item.settings.product.available -%}
+            <div class="swiper-slide">
+              {% render 'cart-upsell-item' product_data: item.settings.product, index: forloop.index %}
+            </div>
+          {%- endif -%}
         {%- endfor -%}
       </div>
       <div class="swiper-pagination"></div>
