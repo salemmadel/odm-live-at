@@ -317,7 +317,7 @@
           "upsell_products_wEpEJn": {
             "type": "upsell_products",
             "settings": {
-              "product": "ausgiesser"
+              "product": "test-product-copy"
             }
           },
           "free_products_JV6wAG": {
